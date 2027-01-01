@@ -1,0 +1,13 @@
+# anyuse
+
+> anyuse makes anybrowser, which lets any AI agent control the browser its user already has open.
+
+Each project has its own `llms.txt` with setup steps and documentation.
+
+## Projects
+
+- [anybrowser](https://anyuse.dev/anybrowser/llms.txt): A Chrome, Safari and Firefox extension plus a local MCP server. Claude Code, Claude Desktop, Cursor, VS Code and other MCP clients use it to work with the user's own tabs, history, bookmarks and signed-in pages.
+
+## Optional
+
+- [Source code](https://github.com/anyusedev)
